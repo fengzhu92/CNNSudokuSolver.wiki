@@ -5,4 +5,4 @@ Welcome to the CNNSudokuSolver wiki!
 * Select Sudoku image file
 ![](https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Select%20File.png)
 * Run to get results
-https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Run.png
+![](https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Run.png)
