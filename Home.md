@@ -5,9 +5,12 @@ Welcome to the CNNSudokuSolver wiki!
 3. Trained a CNN model to detect digits using TensorFlow and Python
 
 
-* Start the Application
-<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/GUI.png" alt="Startup" width="250"/>
-* Select Sudoku image file
-![](https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Select%20File.png)
-* Run to get results
+Start the Application
+<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/GUI.png" alt="Startup" width="600"/>
+
+Select Sudoku image file
+<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Select%20File.png" alt="FileBrowser" width="600"/>
+
+
+Run to get results
 ![](https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Run.png)
