@@ -1,5 +1,10 @@
 Welcome to the CNNSudokuSolver wiki!
 
+1. GUI implemented using Python
+2. Segmentation of Sudoku photo using Computer Vision skills including OpenCV
+3. Trained a CNN model to detect digits using TensorFlow and Python
+
+
 * Start the Application
 ![](https://github.com/fengzhu92/CNNSudokuSolver/blob/master/GUI.png)
 * Select Sudoku image file
