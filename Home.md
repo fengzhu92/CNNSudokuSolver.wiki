@@ -6,11 +6,10 @@ Welcome to the CNNSudokuSolver wiki!
 
 
 Start the Application
-<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/GUI.png" alt="Startup" width="600"/>
+<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/GUI.png" alt="Startup" width="500"/>
 
 Select Sudoku image file
-<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Select%20File.png" alt="FileBrowser" width="600"/>
-
+<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Select%20File.png" alt="FileBrowser" width="500"/>
 
 Run to get results
-![](https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Run.png)
+<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Run.png" alt="Startup" width="500"/>
