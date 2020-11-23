@@ -1,0 +1,1 @@
+Here describes how the puzzle is recognized. 
