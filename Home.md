@@ -5,7 +5,7 @@ Here is how it works:
 3. Trained a CNN model to detect digits using TensorFlow and Python
 
 ## Start the Application<br/>
-<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/GUI.png" alt="Startup" width="500"/>
+<img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/GUI.png" alt="Startup" width="350"/>
 
 ## Select Sudoku image file<br/>
 <img src="https://github.com/fengzhu92/CNNSudokuSolver/blob/master/Select%20File.png" alt="FileBrowser" width="500"/>
